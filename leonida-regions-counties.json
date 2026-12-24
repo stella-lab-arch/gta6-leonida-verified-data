@@ -1,0 +1,77 @@
+{
+  "dataset": "GTA 6 Official Leonida Regions, Poster Counties & Grid Index",
+  "checked_date": "2026-12-24",
+  "interactive_map": "https://gta6mapper.com/",
+  "counties_guide": "https://gta6mapper.com/leonida-counties",
+  "official_regions": [
+    {
+      "name": "Vice City",
+      "real_world_basis": "Miami",
+      "poster_grid": "G6-G7",
+      "county": "Vice-Dale County",
+      "guide_url": "https://gta6mapper.com/locations/vice-city"
+    },
+    {
+      "name": "Leonida Keys",
+      "real_world_basis": "Florida Keys",
+      "poster_grid": "J-L",
+      "county": "Mariana County",
+      "guide_url": "https://gta6mapper.com/locations/leonida-keys"
+    },
+    {
+      "name": "Grassrivers",
+      "real_world_basis": "The Everglades",
+      "poster_grid": "I4-I5",
+      "county": "Mariana / Vice-Dale border",
+      "guide_url": "https://gta6mapper.com/locations/grassrivers"
+    },
+    {
+      "name": "Port Gellhorn",
+      "real_world_basis": "Southwest Florida Gulf Coast",
+      "poster_grid": "E3",
+      "county": "Kelly County",
+      "guide_url": "https://gta6mapper.com/locations/port-gellhorn"
+    },
+    {
+      "name": "Ambrosia",
+      "real_world_basis": "Central Florida / Clewiston industrial belt",
+      "poster_grid": "E5-E6",
+      "county": "Leonard County",
+      "guide_url": "https://gta6mapper.com/locations/ambrosia"
+    },
+    {
+      "name": "Mount Kalaga National Park",
+      "real_world_basis": "Northern Florida / Georgia-border wilderness",
+      "poster_grid": "C5",
+      "county": "Lummox County",
+      "guide_url": "https://gta6mapper.com/locations/mount-kalaga"
+    }
+  ],
+  "official_poster_counties": [
+    {
+      "name": "Lummox County",
+      "grid": "C5",
+      "anchor_region": "Mount Kalaga National Park"
+    },
+    {
+      "name": "Kelly County",
+      "grid": "E4-F4",
+      "anchor_region": "Port Gellhorn"
+    },
+    {
+      "name": "Leonard County",
+      "grid": "E7",
+      "anchor_region": "Ambrosia"
+    },
+    {
+      "name": "Vice-Dale County",
+      "grid": "H7",
+      "anchor_region": "Vice City, Vice Beach, VCIA (H5-H6), Vespucci Island (G8)"
+    },
+    {
+      "name": "Mariana County",
+      "grid": "J4",
+      "anchor_region": "Grassrivers & Leonida Keys"
+    }
+  ]
+}

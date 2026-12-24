@@ -1,0 +1,375 @@
+{
+  "dataset": "GTA 6 Two-Source Verified Cheat Codes (PS5 & Xbox Series X|S)",
+  "checked_date": "2026-12-15",
+  "total_codes": 61,
+  "activation": "Unlocks after main story completion. Hold L1+R1 (PS5) or LB+RB (Xbox Series X|S) on the in-game phone and enter the D-pad sequence.",
+  "interactive_console": "https://gta6mapper.com/gta-6-cheat-codes",
+  "codes": [
+    {
+      "category": "The four cheats that need only the credits",
+      "name": "$250,000",
+      "dpad_sequence": "Up, Right, Down, Left, Up, Left, Down, Right",
+      "note": "Instantly gives you $250,000"
+    },
+    {
+      "category": "The four cheats that need only the credits",
+      "name": "Unlimited Focus",
+      "dpad_sequence": "Down, Up, Up, Down, Up, Down, Up, Down, Up, Right",
+      "note": "Focus never runs out"
+    },
+    {
+      "category": "The four cheats that need only the credits",
+      "name": "Attack Force",
+      "dpad_sequence": "Down, Up, Left, Left, Right, Down, Down, Up, Down",
+      "note": "Bullets and melee attacks launch targets on impact"
+    },
+    {
+      "category": "The four cheats that need only the credits",
+      "name": "Cycle Weather",
+      "dpad_sequence": "Down, Right, Up, Down, Right, Up, Right",
+      "note": "Switches through the weather conditions"
+    },
+    {
+      "category": "Player cheats",
+      "name": "Raise Heat Level",
+      "dpad_sequence": "Left, Down, Right, Down, Up, Down, Up",
+      "note": "Raises your heat level across the map — Lose a 3-star wanted level 25 times"
+    },
+    {
+      "category": "Player cheats",
+      "name": "Raise Wanted Level",
+      "dpad_sequence": "Left, Down, Right, Down, Up, Right, Up",
+      "note": "Raises your wanted level across the map — Lose a 3-star wanted level 50 times"
+    },
+    {
+      "category": "Player cheats",
+      "name": "Body Armor",
+      "dpad_sequence": "Down, Up, Left, Up, Up, Up, Up, Up, Down, Down",
+      "note": "Adds body armour to your loadout — Complete 100 workouts"
+    },
+    {
+      "category": "Player cheats",
+      "name": "Drunk",
+      "dpad_sequence": "Up, Left, Right, Up, Up, Left, Right, Up, Left, Right",
+      "note": "Makes you and your partner instantly drunk — Spend $2,500 on alcohol"
+    },
+    {
+      "category": "Player cheats",
+      "name": "No Fall Damage",
+      "dpad_sequence": "Down, Up, Up, Up, Up, Up, Up, Up, Down",
+      "note": "Immune to fall damage — Survive a 40 ft freefall 20 times"
+    },
+    {
+      "category": "Player cheats",
+      "name": "Parachute",
+      "dpad_sequence": "Right, Up, Left, Up, Right, Up, Left, Up, Right",
+      "note": "Adds a parachute to your loadout — 50 skydives or BASE jumps from 300 ft or higher"
+    },
+    {
+      "category": "Player cheats",
+      "name": "Repair Vehicle",
+      "dpad_sequence": "Right, Down, Down, Right, Down, Right, Right, Down",
+      "note": "Fully repairs your current vehicle — Finish 1st in 10 races across Gellhorn Raceway, Thrillbilly Mud Club and Boone Speedway"
+    },
+    {
+      "category": "Player cheats",
+      "name": "Unlimited Nitrous",
+      "dpad_sequence": "Right, Down, Down, Right, Down, Right, Right, Left",
+      "note": "Nitrous and fuel never run out — Complete 50 stunt jumps"
+    },
+    {
+      "category": "Combat cheats",
+      "name": "Max Ammo",
+      "dpad_sequence": "Down, Up, Right, Down, Left, Left, Up, Up, Down, Left",
+      "note": "Fills all ammo to maximum — 25 bronze medals or better at shooting ranges"
+    },
+    {
+      "category": "Combat cheats",
+      "name": "Infinite Ammo",
+      "dpad_sequence": "Down, Up, Right, Down, Left, Left, Up, Down, Down, Down",
+      "note": "Ammo never runs out — 25 silver medals or better"
+    },
+    {
+      "category": "Combat cheats",
+      "name": "No Reload",
+      "dpad_sequence": "Down, Up, Right, Down, Left, Left, Up, Down, Down, Up",
+      "note": "Infinite ammo, no reloading — 25 gold medals"
+    },
+    {
+      "category": "Combat cheats",
+      "name": "Exploding Balls",
+      "dpad_sequence": "Down, Up, Left, Left, Right, Down, Down, Up, Right",
+      "note": "Sports balls explode on impact — Hit 20 enemies with explosive damage"
+    },
+    {
+      "category": "Combat cheats",
+      "name": "Vehicle Force",
+      "dpad_sequence": "Down, Up, Left, Left, Right, Down, Left, Up, Down",
+      "note": "Vehicle collisions launch targets — Kill 25 enemies with a vehicle"
+    },
+    {
+      "category": "Combat cheats",
+      "name": "All Explosive Weapons",
+      "dpad_sequence": "Right, Up, Left, Up, Right, Up, Left, Up, Left",
+      "note": "All explosive weapons, full ammo — Throw 100 grenades"
+    },
+    {
+      "category": "Combat cheats",
+      "name": "Incendiary Ammo",
+      "dpad_sequence": "Down, Up, Right, Down, Left, Down, Up, Right, Down, Down",
+      "note": "All ammo is incendiary — Burn 100 enemies with fire damage"
+    },
+    {
+      "category": "Combat cheats",
+      "name": "Exploding Bottles",
+      "dpad_sequence": "Down, Up, Left, Left, Right, Down, Down, Up, Left",
+      "note": "Bottles explode when damaged — Throw 100 Molotovs"
+    },
+    {
+      "category": "Combat cheats",
+      "name": "Explosive Shotgun",
+      "dpad_sequence": "Down, Up, Right, Down, Left, Down, Up, Right, Down, Left",
+      "note": "Adds a Mason & Keen Shortstraw firing explosive shells — Hit 100 enemies with explosive damage"
+    },
+    {
+      "category": "Combat cheats",
+      "name": "Hauners H-AT",
+      "dpad_sequence": "Right, Up, Left, Up, Right, Up, Left, Up, Up",
+      "note": "Adds a Hauners H-AT to your loadout — Blow up 100 vehicles"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Maibatsu Boomazoom",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Left, Up, Left",
+      "note": "Complete 5 shopping challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "MTL Pumper",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Right, Right, Up",
+      "note": "Find it in the Progress menu"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "HVY Bulldozer",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Right, Right, Down",
+      "note": "Find it in the Progress menu"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Interstate Ambulance",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Right, Right, Right",
+      "note": "Find it in the Progress menu"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Airboat 09",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Down, Up, Right",
+      "note": "Complete 5 survival challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Maibatsu Sanchez",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Left, Right, Up",
+      "note": "Complete 5 criminal challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Lapwing Mallard",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Up, Up, Up",
+      "note": "Complete 5 vehicle challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Nagasaki Sea Sparrow",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Up, Up, Right",
+      "note": "Complete 5 exploration challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Speeder 700 GT",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Down, Up, Up",
+      "note": "Complete 5 combat challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Vapid Stanier G2 Taxi",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Right, Right, Left",
+      "note": "Complete 5 sports challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Tuff BMX",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Left, Up, Right",
+      "note": "Complete 5 fitness challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Bravado Banshee",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Right, Up, Left",
+      "note": "Complete all combat challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Nagasaki Carbon RS",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Left, Up, Up",
+      "note": "Complete all exploration challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "'65 Vapid Dominator",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Right, Left, Right",
+      "note": "Complete all fitness challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Progen Emerus",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Right, Up, Right",
+      "note": "Complete all vehicle challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Truffade Thrax",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Right, Up, Up",
+      "note": "Complete all shopping challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Western Zombie Bobber",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Left, Up, Down",
+      "note": "Complete all criminal challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Hauners Rhino Tank",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Right, Left, Up",
+      "note": "Complete all survival challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Brimstone Golfer",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Right, Up, Down",
+      "note": "Complete all sports challenges"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Inflatable Flamingo",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Down, Up, Down",
+      "note": "Destroy 50 cocaine flamingos"
+    },
+    {
+      "category": "Vehicle spawn cheats",
+      "name": "Hauners P-996 Lazer",
+      "dpad_sequence": "Left, Up, Right, Down, Left, Up, Up, Down",
+      "note": "Complete all challenges"
+    },
+    {
+      "category": "Environment and time cheats",
+      "name": "Move Time Forward",
+      "dpad_sequence": "Down, Right, Up, Down, Right, Up, Up",
+      "note": "Moves the time of day forward — Find 10 collectible watches"
+    },
+    {
+      "category": "Environment and time cheats",
+      "name": "Pause Time of Day",
+      "dpad_sequence": "Down, Right, Up, Down, Right, Up, Left",
+      "note": "Freezes the current time of day — Find 20 collectible watches"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Golden Hour",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Up, Up",
+      "note": "Spend 4 hours holding hands with your partner"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Powdered Sugar",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Up, Right",
+      "note": "Scan all space debris with WAiNK"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Pinhole",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Up, Down",
+      "note": "Clear 25 gang operations with your partner"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Neon Jungle",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Up, Left",
+      "note": "Discover all 16 Girlypop vehicles"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Yesteryear",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Right, Up",
+      "note": "Discover the Ridgway"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Cataclysm",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Right, Right",
+      "note": "Discover Martha's Vamos in the Progress menu"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Videotape",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Right, Down",
+      "note": "Complete 50 activities with your partner"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Dark Mirror",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Right, Left",
+      "note": "Make $500,000 selling vehicles"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Migraine",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Down, Up",
+      "note": "Survive 6 minutes with a 6-star wanted level"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Dollhouse",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Down, Right",
+      "note": "Spend 8 hours with your partner"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Bubblegum",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Down, Down",
+      "note": "Find all 24 Vice City Flamingos collectible cards"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Fast Forward",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Down, Left",
+      "note": "Complete 50 meditations"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Fisheye",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Left, Up",
+      "note": "Catch 100 fish"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Faded Glory",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Left, Right",
+      "note": "Rob 50 stores with your partner"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Pixel Art",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Left, Down",
+      "note": "Make $250,000 selling collectibles"
+    },
+    {
+      "category": "Screen filters",
+      "name": "Hellscape",
+      "dpad_sequence": "Down, Down, Up, Right, Right, Up, Left, Left, Left, Left",
+      "note": "Steal 100 cop vehicles"
+    }
+  ]
+}
